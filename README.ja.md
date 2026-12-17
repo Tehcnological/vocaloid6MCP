@@ -2,6 +2,8 @@
 
 [English README](README.md)
 
+> 外部からのコード貢献とプルリクエストは、本プロジェクトを utAIro に統合する準備が整うまで、一時的に受け付けていません。バグ報告、機能要望、ご意見は、引き続き GitHub Issues で歓迎します。
+
 MCP クライアント（Claude、Cursor、VS Code、Codex、Gemini CLI など）の AI アシスタントから Windows の **VOCALOID6 Editor** を操作し、**VOCALOID3・4・5・6** 用の
 プロジェクトを作成できるようにします。英語・日本語・中国語・韓国語・スペイン語のメロディと歌詞、インストール済みの
 すべての音源（VOCALOID:AI 音源と VOCALOID3/4/5 音源）、ピッチや表情のカーブ、再生、WAV/MIDI 書き出しに対応します。

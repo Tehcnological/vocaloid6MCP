@@ -2,6 +2,8 @@
 
 [日本語版 README はこちら](README.ja.md)
 
+> External code contributions and pull requests are temporarily closed while this project is prepared for integration into utAIro. Bug reports, feature requests and general feedback remain welcome through GitHub Issues.
+
 Lets AI assistants in any MCP client (Claude, Cursor, VS Code, Codex, Gemini CLI and others) operate the **VOCALOID6 Editor** on Windows and write projects for
 **VOCALOID3, 4, 5 and 6**: melodies and lyrics in English, Japanese, Chinese, Korean and Spanish, any installed
 voicebank (VOCALOID:AI banks and classic VOCALOID3/4/5 banks), pitch and expression curves, playback and
